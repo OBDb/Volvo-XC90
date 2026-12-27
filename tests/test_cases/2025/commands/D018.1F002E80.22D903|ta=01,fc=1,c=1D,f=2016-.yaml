@@ -1,0 +1,7 @@
+command_id: D018.1F002E80.22D903|ta=01,fc=1,c=1D,f=2016-
+test_cases:
+- expected_values:
+    XC90_DIST_SINCE_SERVICE: 6203
+  response: |-
+    1F002E80100962D903183B00
+    1F002E80219000A300000000
