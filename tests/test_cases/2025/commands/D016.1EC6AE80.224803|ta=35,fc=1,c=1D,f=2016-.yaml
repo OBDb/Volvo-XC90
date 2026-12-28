@@ -4,5 +4,14 @@ test_cases:
     XC90_HVBAT_V: 3.66
   response: 1EC6AE8005624803016E
 - expected_values:
+    XC90_HVBAT_V: 3.75
+  response: 1EC6AE80056248030177
+- expected_values:
+    XC90_HVBAT_V: 3.76
+  response: 1EC6AE80056248030178
+- expected_values:
+    XC90_HVBAT_V: 3.77
+  response: 1EC6AE80056248030179
+- expected_values:
     XC90_HVBAT_V: 3.81
   response: 1EC6AE8005624803017D

@@ -717,7 +717,7 @@
   "signals": [
     {"id": "XC90_AUXILIARY_WATER_PMP", "path": "Climate", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Auxiliary water pump duty cycle"}
   ]},
-{ "hdr": "D01A", "rax": "1F422E80", "pri": "1D", "tst": "11", "fcm1": true, "cmd": {"22": "4337"}, "freq": 5, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021, 2022, 2023], "from": 2025 },
+{ "hdr": "D01A", "rax": "1F422E80", "pri": "1D", "tst": "11", "fcm1": true, "cmd": {"22": "4337"}, "freq": 5, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021, 2022, 2023], "from": 2026 },
   "signals": [
     {"id": "XC90_HEAT_EXCHANGER_T_V_2", "path": "Climate", "fmt": { "len": 8, "max": 406, "min": -409, "mul": 16, "div": 5, "sign": true, "unit": "celsius" }, "name": "Heater core temperature, variant 2"}
   ]},
@@ -737,11 +737,11 @@
     {"id": "XC90_FOH_INLET_WATER_T",  "path": "Climate", "fmt": {          "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Fuel-operated heater, inlet water temperature"},
     {"id": "XC90_FOH_OUTLET_WATER_T", "path": "Climate", "fmt": {"bix": 8, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Fuel-operated heater, outlet water temperature"}
   ]},
-{ "hdr": "D01A", "rax": "1F422E80", "pri": "1D", "tst": "11", "fcm1": true, "cmd": {"22": "9820"}, "freq": 5, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021, 2022, 2023], "from": 2025 },
+{ "hdr": "D01A", "rax": "1F422E80", "pri": "1D", "tst": "11", "fcm1": true, "cmd": {"22": "9820"}, "freq": 5, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021, 2022, 2023], "from": 2026 },
   "signals": [
     {"id": "XC90_EVAPORATOR_T_V_2", "path": "Climate", "fmt": { "len": 8, "max": 406, "min": -409, "mul": 16, "div": 5, "sign": true, "unit": "celsius" }, "name": "Evaporator temperature v.2"}
   ]},
-{ "hdr": "D01A", "rax": "1F422E80", "pri": "1D", "tst": "11", "fcm1": true, "cmd": {"22": "9843"}, "freq": 5, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021, 2022, 2023], "from": 2025 },
+{ "hdr": "D01A", "rax": "1F422E80", "pri": "1D", "tst": "11", "fcm1": true, "cmd": {"22": "9843"}, "freq": 5, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021, 2022, 2023], "from": 2026 },
   "signals": [
     {"id": "XC90_INTERIOR_T", "path": "Climate", "fmt": { "len": 8, "max": 144, "min": -60, "mul": 4, "div": 5, "add": -60, "unit": "celsius" }, "name": "Interior temperature"}
   ]},
