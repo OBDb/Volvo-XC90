@@ -1,5 +1,8 @@
 command_id: D01A.1F422E80.229820|ta=11,fc=1,c=1D,f=2016-
 test_cases:
 - expected_values:
+    XC90_EVAPORATOR_T_V_2: 0
+  response: 1F422E800662982000AC6C
+- expected_values:
     XC90_EVAPORATOR_T_V_2: 6.4
   response: 1F422E800662982002DC58

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     XC90_HEAT_EXCHANGER_T_V_2: 54.4
   response: 1F422E8006624337118424
+- expected_values:
+    XC90_HEAT_EXCHANGER_T_V_2: 89.6
+  response: 1F422E80066243371C240C

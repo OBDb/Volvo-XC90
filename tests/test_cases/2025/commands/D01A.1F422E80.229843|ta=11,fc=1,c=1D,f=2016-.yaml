@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     XC90_INTERIOR_T: 19.2
   response: 1F422E8005629843637C
+- expected_values:
+    XC90_INTERIOR_T: 20
+  response: 1F422E800562984364FC
