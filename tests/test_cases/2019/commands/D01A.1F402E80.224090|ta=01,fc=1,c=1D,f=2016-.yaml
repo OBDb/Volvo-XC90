@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     XC90_BAT_CURRENT: 4.375
   response: 1F402E80056240902046
+- expected_values:
+    XC90_BAT_CURRENT: 5.25
+  response: 1F402E80056240902054
